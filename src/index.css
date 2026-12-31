@@ -1,0 +1,833 @@
+@import "tailwindcss";
+
+/* Exact Showit CDN @font-face declarations from reference HTML */
+@font-face {
+  font-family: 'Dominique Bold';
+  src: url('https://static.showit.co/file/E36lYFmD3K1aXEKXOuDblA/118862/dominique-bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dominique Semi Bold';
+  src: url('https://static.showit.co/file/UuSej5Bp4VFQEWCTEpB_2w/118862/dominique-semibold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Neue Montreal Thin';
+  src: url('https://static.showit.co/file/fh-REblsSc2YWy8cGXK0Yw/118862/ppneuemontreal-thin.woff') format('woff');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Neue Montreal Light';
+  src: url('https://static.showit.co/file/O2Jz2wUjSaaBJKsB31f4_Q/118862/ppneuemontreal-light.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Neue Montreal Regular';
+  src: url('https://static.showit.co/file/HePRFUfiQle9z8h72Z3tbg/118862/ppneuemontreal-regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Neue Montreal Medium';
+  src: url('https://static.showit.co/file/oIePnL0cTTuTQPPNIjzR4g/118862/ppneuemontreal-medium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Neue Montreal SemiBold';
+  src: url('https://static.showit.co/file/YA9-yJjZTsmyAj6tuvXH0w/118862/ppneuemontreal-semibold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HK Grotesk Semi Bold';
+  src: url('https://static.showit.co/file/ck1RLzBYSOReWl7Sw4lXZw/118862/hk-grotesk_semibold-webfont.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Desirable Calligraphy';
+  src: url('https://static.showit.co/file/OBFrf5N7TxGuEiJ25OUDjg/118862/desirable_calligraphy-webfont.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Wild Star';
+  src: url('https://static.showit.co/file/Iwv9mRepRj-HUlhjwAtH3g/118862/wildstar.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jane Austen';
+  src: url('https://static.showit.co/file/IfpeAreJl0xNnjKX407YFA/118862/janeaust.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dominique Extra Bold';
+  src: url('https://static.showit.co/file/X4o3qVAWmDYQbXP0QSO7nQ/118862/dominique-extrabold.woff') format('woff');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sea Salt Upright';
+  src: url('https://static.showit.co/file/eAI3M26ZJmRFe9aH5g9oPQ/118862/seasalt_upright-webfont.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mark My Words';
+  src: url('https://static.showit.co/file/qmu37w10Rx2yB7s76I0s9g/118862/markmywordssvg-obliquetight-svg-webfont.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-canvas: #0f0f0f;
+  --color-deep: #0b0b0b;
+  --color-ink: #f2f6fc;
+  --color-lime: #d2de63;
+  --color-lime-footer: #d8e274;
+  --color-forest: #0e2521;
+  --color-forest-alt: #0f2420;
+  --color-teal-slate: #193d48;
+  --color-emerald-deep: #016854;
+  --color-divider: #2e2e2e;
+  --color-divider-strong: #383838;
+  --color-card-border: #4a4a4a;
+  --font-sans: "Inter Tight", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #0f0f0f;
+    color: #f2f6fc;
+    font-family: "Inter Tight", system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #0f0f0f;
+    color: #f2f6fc;
+    font-family: "Inter Tight", system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+  }
+
+  strong,
+  b {
+    font-family: 'Neue Montreal SemiBold', "Inter Tight", sans-serif;
+    font-weight: 600;
+  }
+}
+
+/* Exact typography utilities */
+.font-dominique {
+  font-family: 'Dominique Bold', Georgia, serif;
+  font-weight: 700;
+}
+
+.font-dominique-semi {
+  font-family: 'Dominique Semi Bold', Georgia, serif;
+  font-weight: 600;
+}
+
+.font-montreal-thin {
+  font-family: 'Neue Montreal Thin', "Inter Tight", sans-serif;
+  font-weight: 100;
+}
+
+.font-montreal-light {
+  font-family: 'Neue Montreal Light', "Inter Tight", sans-serif;
+  font-weight: 300;
+}
+
+.font-montreal-regular {
+  font-family: 'Neue Montreal Regular', "Inter Tight", sans-serif;
+  font-weight: 400;
+}
+
+.font-montreal-medium {
+  font-family: 'Neue Montreal Medium', "Inter Tight", sans-serif;
+  font-weight: 500;
+}
+
+.font-montreal-semibold {
+  font-family: 'Neue Montreal SemiBold', "Inter Tight", sans-serif;
+  font-weight: 600;
+}
+
+.font-hk {
+  font-family: 'HK Grotesk Semi Bold', "Inter Tight", sans-serif;
+  font-weight: 600;
+}
+
+.font-jane {
+  font-family: 'Jane Austen', cursive, serif;
+  font-weight: 400;
+}
+
+.font-calligraphy {
+  font-family: 'Desirable Calligraphy', cursive, serif;
+  font-weight: 400;
+}
+
+.font-wildstar {
+  font-family: 'Wild Star', cursive, serif;
+  font-weight: 400;
+}
+
+.font-dominique-extra {
+  font-family: 'Dominique Extra Bold', 'Dominique Bold', Georgia, serif;
+  font-weight: 800;
+}
+
+.font-seasalt {
+  font-family: 'Sea Salt Upright', cursive, serif;
+  font-weight: 400;
+}
+
+.font-mark {
+  font-family: 'Mark My Words', cursive, serif;
+  font-weight: 400;
+}
+
+.font-inter {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Exact Showit st-primary sharp button */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: 0px;
+  border: 0px solid #0f0f0f;
+  background-color: rgba(210, 222, 99, 1);
+  color: rgba(15, 15, 15, 1);
+  font-family: 'Neue Montreal Medium', "Inter Tight", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0em;
+  padding: 12px 25px;
+  text-align: center;
+  transition: background-color 0.5s ease, color 0.5s ease;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: rgba(210, 222, 99, 0.8);
+  color: rgba(15, 15, 15, 0.8);
+}
+
+@media (max-width: 768px) {
+  .btn-primary {
+    font-size: 12px;
+    padding: 10px 20px;
+  }
+}
+
+.btn-emerald {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: 0px;
+  background-color: rgba(1, 104, 84, 1);
+  color: rgba(242, 246, 252, 1);
+  font-family: 'Neue Montreal Medium', "Inter Tight", sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  padding: 12px 25px;
+  transition: background-color 0.5s ease, color 0.5s ease;
+  cursor: pointer;
+}
+
+.btn-emerald:hover {
+  background-color: rgba(1, 104, 84, 0.8);
+  color: rgba(242, 246, 252, 0.8);
+}
+
+/* Services Hover Dropdown (exact from reference HTML) */
+.services-dropdown-wrapper {
+  position: relative;
+}
+
+.services-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-8px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px 16px;
+  background-color: rgba(15, 15, 15, 0.96);
+  border: 1px solid rgba(56, 56, 56, 0.8);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+  z-index: 60;
+}
+
+.services-dropdown-wrapper:hover .services-dropdown-menu,
+.services-dropdown-wrapper:focus-within .services-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+.services-dropdown-menu a,
+.services-dropdown-menu button {
+  font-family: 'HK Grotesk Semi Bold', "Inter Tight", sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  color: #d2de63;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.services-dropdown-menu a:hover,
+.services-dropdown-menu button:hover {
+  opacity: 0.7;
+}
+
+/* Designer / Actor Pill Toggle */
+.role-toggle-track {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 82px;
+  height: 44px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  background-color: rgba(15, 15, 15, 0.45);
+  padding: 4px;
+  transition: border-color 0.25s ease;
+  cursor: pointer;
+}
+
+.role-toggle-track:hover {
+  border-color: rgba(255, 255, 255, 1);
+}
+
+.role-toggle-thumb {
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  background-color: #d2de63;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.role-toggle-thumb.is-actor {
+  transform: translateX(38px);
+}
+
+/* Exact Horizontal Testimonial Carousel from reference HTML */
+.horizontal-slider-wrapper {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+.horizontal-slider-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: scroll-horizontal 150s linear infinite;
+}
+
+.horizontal-slider-track.paused {
+  animation: none;
+  transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes scroll-horizontal {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-450px * 20 - 20px * 20));
+  }
+}
+
+.horizontal-box {
+  flex-shrink: 0;
+  width: 450px;
+  height: 625px;
+  background: transparent;
+  border: 1px solid #4a4a4a;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.horizontal-box.alt {
+  background: #0f2420;
+  border: none;
+}
+
+.horizontal-box .testimonial-image {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  width: 96px;
+  height: 96px;
+}
+
+.horizontal-box .testimonial-content {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 375px;
+  width: 375px;
+}
+
+.horizontal-box .testimonial-stars {
+  font-family: 'Neue Montreal Light', "Inter Tight", sans-serif;
+  font-weight: 300;
+  font-size: 17px;
+  color: #d2de63;
+  letter-spacing: 0.2em;
+  margin-bottom: 17px;
+}
+
+.horizontal-box .testimonial-headline {
+  font-family: 'Neue Montreal Light', "Inter Tight", sans-serif;
+  font-weight: 300;
+  font-size: 27px;
+  color: #ffffff;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  margin-bottom: 15px;
+  max-width: 375px;
+}
+
+.horizontal-box .testimonial-paragraph {
+  font-family: 'Inter Tight', sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  color: #ffffff;
+  line-height: 1.5;
+  margin-bottom: 17px;
+  max-width: 375px;
+}
+
+.horizontal-box .testimonial-subhead {
+  font-family: 'HK Grotesk Semi Bold', "Inter Tight", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #ffffff;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+  max-width: 375px;
+}
+
+.horizontal-nav-arrows {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  padding: 18px 0 0 0;
+  font-family: 'Neue Montreal Thin', "Inter Tight", sans-serif;
+  font-weight: 100;
+  font-size: 30px;
+  color: #ffffff;
+  user-select: none;
+}
+
+.horizontal-nav-arrows button {
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  color: inherit;
+  font: inherit;
+  padding: 4px 10px;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.horizontal-nav-arrows button:hover {
+  opacity: 0.7;
+  color: #d2de63;
+}
+
+@media (max-width: 768px) {
+  .horizontal-slider-wrapper {
+    width: 100%;
+    left: auto;
+    right: auto;
+    margin-left: 0;
+    margin-right: 0;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .horizontal-slider-wrapper::-webkit-scrollbar {
+    display: none;
+  }
+
+  .horizontal-slider-track {
+    gap: 15px;
+    animation: none !important;
+    padding-left: calc((100vw - 300px) / 2);
+    padding-right: calc((100vw - 300px) / 2);
+  }
+
+  .horizontal-box {
+    width: 300px;
+    height: 500px;
+    scroll-snap-align: center;
+  }
+
+  .horizontal-box .testimonial-image {
+    top: 19px;
+    right: 19px;
+    width: 72px;
+    height: 72px;
+  }
+
+  .horizontal-box .testimonial-content {
+    bottom: 25px;
+    max-width: 260px;
+    width: 260px;
+  }
+
+  .horizontal-box .testimonial-stars {
+    font-size: 13px;
+    margin-bottom: 13px;
+  }
+
+  .horizontal-box .testimonial-headline {
+    font-size: 19px;
+    margin-bottom: 10px;
+    max-width: 260px;
+  }
+
+  .horizontal-box .testimonial-paragraph {
+    font-size: 13px;
+    margin-bottom: 12px;
+    max-width: 260px;
+  }
+
+  .horizontal-box .testimonial-subhead {
+    font-size: 12px;
+    max-width: 260px;
+  }
+
+  .horizontal-box .testimonial-subhead .client-title {
+    display: none;
+  }
+}
+
+/* Word-by-word specialize reveal (exact from reference HTML) */
+.fade-words-specialize {
+  font-family: 'Dominique Bold', Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(59px, 11.5vw, 166px);
+  color: #f2f6fc;
+  text-align: center;
+  line-height: 0.8em;
+}
+
+@media (max-width: 768px) {
+  .fade-words-specialize {
+    font-size: 59px;
+    line-height: 0.85em;
+  }
+}
+
+.fade-words-specialize .word {
+  opacity: 0;
+  display: inline-block;
+  margin-right: 0.16em;
+}
+
+.fade-words-specialize .word:last-child {
+  margin-right: 0;
+}
+
+.fade-words-specialize.animate .word {
+  animation: fadeInSpecialize 0.6s ease forwards;
+}
+
+@keyframes fadeInSpecialize {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Marquee strip */
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 45s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Hero subtle fade in */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-in {
+  animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Ambient emerald radial glow */
+.ambient-emerald-glow {
+  background: radial-gradient(
+      ellipse 65% 55% at 25% 45%,
+      rgba(1, 104, 84, 0.36),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 60% 50% at 78% 55%,
+      rgba(25, 61, 72, 0.42),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 50% 45% at 50% 82%,
+      rgba(210, 222, 99, 0.14),
+      transparent 70%
+    );
+}
+
+/* Exact floating client text bubble shadow */
+.client-bubble-shadow {
+  filter: drop-shadow(2px 2px 5px rgba(0, 0, 0, 0.5));
+}
+
+/* Hover-reveal overlays for More Ways columns */
+.more-ways-card .more-ways-overlay {
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+.more-ways-card:hover .more-ways-overlay {
+  opacity: 0;
+}
+
+.more-ways-card .more-ways-media {
+  transition: opacity 0.5s ease, transform 0.8s ease;
+}
+
+.more-ways-card:hover .more-ways-media {
+  transform: scale(1.03);
+}
+
+/* Social footer tile hover opacity */
+.social-footer-tile-tiktok .social-tile-bg {
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+.social-footer-tile-tiktok:hover .social-tile-bg {
+  opacity: 0.6;
+}
+
+.social-footer-tile-threads .social-tile-bg {
+  opacity: 0.7;
+  transition: opacity 0.25s ease;
+}
+.social-footer-tile-threads:hover .social-tile-bg {
+  opacity: 0.4;
+}
+
+.social-footer-tile-insta .social-tile-bg {
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+.social-footer-tile-insta:hover .social-tile-bg {
+  opacity: 0.6;
+}
+
+/* Vertical FAQ transition */
+.faq-icon-plus {
+  transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0b0b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e2e2e;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d2de63;
+}
+
+/* Portfolio Page Testimonial Marquee (exact 371x538 ShowIt geometry) */
+.portfolio-slider-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: portfolio-scroll 40s linear infinite;
+}
+
+.portfolio-slider-track.paused {
+  animation: none;
+  transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes portfolio-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-371px * 6 - 20px * 6));
+  }
+}
+
+.portfolio-testimonial-box {
+  flex-shrink: 0;
+  width: 371px;
+  height: 538px;
+  background: transparent;
+  border: 1px solid #4a4a4a;
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.portfolio-testimonial-box.is-alt {
+  background: #0f2420;
+  border: none;
+}
+
+.portfolio-testimonial-box.is-photo {
+  background-size: cover;
+  background-position: center;
+  border: none;
+}
+
+.portfolio-testimonial-box.is-photo::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 75%;
+  background: linear-gradient(to top, #0f0f0f 0%, transparent 100%);
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .portfolio-slider-track {
+    gap: 15px;
+    animation: none !important;
+  }
+
+  .portfolio-testimonial-box {
+    width: 280px;
+    height: 406px;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-hero-in,
+  .animate-marquee,
+  .horizontal-slider-track,
+  .portfolio-slider-track,
+  .fade-words-specialize.animate .word {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
